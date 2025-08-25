@@ -1,0 +1,166 @@
+{
+  "global": [
+    {
+      "id": 1,
+      "title": "FDA Approves 950+ AI-Enabled Medical Devices",
+      "summary": "The Food and Drug Administration has authorized over 950 AI or machine learning-enabled devices as of August 2024, representing a dramatic increase from just 6 devices in 2015.",
+      "date": "2025-08-20",
+      "source": "MedTech Dive",
+      "category": "Regulation",
+      "link": "https://www.medtechdive.com/news/fda-ai-medical-devices-growth/728975/",
+      "image": "image:33"
+    },
+    {
+      "id": 2,
+      "title": "EU Approves \u20ac403M Funding for Medical Device Innovation",
+      "summary": "European Commission approved up to 403 million euros in public funding for 10 companies to support innovation in medical devices, expected to generate 966 million euros in private investments.",
+      "date": "2025-07-22",
+      "source": "Reuters",
+      "category": "Funding",
+      "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/eu-approves-403-mln-funding-companies-boost-medical-device-innovation-2025-07-22/",
+      "image": "image:31"
+    },
+    {
+      "id": 3,
+      "title": "China Releases 10 Measures for High-End Medical Devices",
+      "summary": "China's NMPA announced new regulatory measures to accelerate development of AI-powered diagnostics and surgical robotics, prioritizing breakthrough technologies for global competitiveness.",
+      "date": "2025-07-21",
+      "source": "China Briefing",
+      "category": "Regulation",
+      "link": "https://www.china-briefing.com/news/china-strategy-for-advancing-high-end-medical-devices-in-2025/",
+      "image": "image:32"
+    },
+    {
+      "id": 4,
+      "title": "Aktiia Receives FDA Clearance for Cuffless Blood Pressure Monitor",
+      "summary": "Aktiia secured FDA authorization for the first cuffless blood pressure monitor approved for over-the-counter use, marking a breakthrough in wearable health technology.",
+      "date": "2025-07-15",
+      "source": "MedTech Dive",
+      "category": "Innovation",
+      "link": "https://www.medtechdive.com/news/aktiia-fda-clearance-cuffless-blood-pressure-monitor/",
+      "image": "image:38"
+    },
+    {
+      "id": 5,
+      "title": "Luna Health Raises $23.6M for Insulin Patch Pump",
+      "summary": "The startup secured funding to develop a small patch pump with closed-loop algorithm for nighttime glucose control, targeting improved diabetes management.",
+      "date": "2025-08-18",
+      "source": "MedTech Dive",
+      "category": "Funding",
+      "link": "https://www.medtechdive.com/news/luna-health-insulin-patch-pump-funding/",
+      "image": "image:37"
+    },
+    {
+      "id": 6,
+      "title": "Medtronic Adds Board Seats After Elliott Investment",
+      "summary": "CEO Geoff Martha announced new board initiatives done in partnership with activist investor Elliott Investment Management to drive strategic improvements.",
+      "date": "2025-08-19",
+      "source": "MedTech Dive",
+      "category": "Others",
+      "link": "https://www.medtechdive.com/news/medtronic-board-elliott-investment/",
+      "image": "image:34"
+    },
+    {
+      "id": 7,
+      "title": "Philips Invests $150M in AI-Enabled Manufacturing",
+      "summary": "The investment includes expanding manufacturing and R&D capabilities at its Pennsylvania facility to support AI-enabled medical technology development.",
+      "date": "2025-08-15",
+      "source": "MedTech Dive",
+      "category": "Innovation",
+      "link": "https://www.medtechdive.com/news/philips-ai-manufacturing-investment/",
+      "image": "image:36"
+    },
+    {
+      "id": 8,
+      "title": "CMR Surgical Expands US Robot Operations",
+      "summary": "CMR Surgical hired Chris O'Hara as commercial president for US operations following FDA authorization of its Versius surgical robot system.",
+      "date": "2025-08-19",
+      "source": "MedTech Dive",
+      "category": "Innovation",
+      "link": "https://www.medtechdive.com/news/cmr-surgical-us-expansion/",
+      "image": "image:31"
+    }
+  ],
+  "indian": [
+    {
+      "id": 101,
+      "title": "India's MedTech Market to Reach $50B by 2030",
+      "summary": "Indian medical device industry projected to grow from current $12 billion to $50 billion by 2030, with government targeting 10-12% global market share within 25 years.",
+      "date": "2025-08-20",
+      "source": "EY India",
+      "category": "Others",
+      "link": "https://www.ey.com/en_in/insights/health/india-s-medtech-transformation-paving-the-path-to-global-leadership",
+      "image": "image:35"
+    },
+    {
+      "id": 102,
+      "title": "Renalyx Launches AI-Enabled Dialysis Machine",
+      "summary": "Renalyx Health Systems introduced RxT21 dialysis machine with real-time AI monitoring at \u20b96.7 lakh, planning global market expansion and scaled production.",
+      "date": "2025-08-18",
+      "source": "Business Standard",
+      "category": "Innovation",
+      "link": "https://www.business-standard.com/topic/medical-devices",
+      "image": "image:33"
+    },
+    {
+      "id": 103,
+      "title": "TDB Funds India's First Thrombectomy Device",
+      "summary": "Technology Development Board approved funding for S3V Vascular Technologies to manufacture India's first indigenous thrombectomy device, reducing import dependency for stroke care.",
+      "date": "2025-08-15",
+      "source": "Business Standard",
+      "category": "Research and Development",
+      "link": "https://www.business-standard.com/topic/medical-devices",
+      "image": "image:32"
+    },
+    {
+      "id": 104,
+      "title": "BHISHM Cubes Deployed at Border Hospitals",
+      "summary": "Indigenous portable modular medical facilities deployed at AIIMS Jammu and SKIMS Srinagar to bolster medical readiness near India-Pakistan border under Aarogya Maitri project.",
+      "date": "2025-08-12",
+      "source": "Business Standard",
+      "category": "Innovation",
+      "link": "https://www.business-standard.com/topic/medical-devices",
+      "image": "image:34"
+    },
+    {
+      "id": 105,
+      "title": "India MedTech Expo 2025 Set for September",
+      "summary": "Second edition of India MedTech Expo scheduled at Bharat Mandapam, New Delhi from September 4-6, showcasing India's journey and opportunities in medical device sector.",
+      "date": "2025-08-22",
+      "source": "India MedTech Expo",
+      "category": "Others",
+      "link": "https://indiamedtechexpo.in",
+      "image": "image:37"
+    },
+    {
+      "id": 106,
+      "title": "Wipro GE Healthcare Plans \u20b98,000 Cr Investment",
+      "summary": "Company announced plans to invest \u20b98,000 crore over 5 years in medical device manufacturing and local R&D, with 'Made in India' PET CT scanners for export to 15 countries.",
+      "date": "2025-08-10",
+      "source": "Moneycontrol",
+      "category": "Funding",
+      "link": "https://www.moneycontrol.com/news/tags/medical-devices.html",
+      "image": "image:36"
+    },
+    {
+      "id": 107,
+      "title": "India Develops Handheld Brain Injury Scanner",
+      "summary": "Indigenous development of portable brain injury scanning devices to avoid treatment delays, representing breakthrough in emergency medical diagnostics technology.",
+      "date": "2025-08-23",
+      "source": "ET HealthWorld",
+      "category": "Research and Development",
+      "link": "https://health.economictimes.indiatimes.com/news/medical-devices",
+      "image": "image:38"
+    },
+    {
+      "id": 108,
+      "title": "MedTech Startups Drive 70% Digital Innovation",
+      "summary": "Over 70% of Indian MedTech startup innovations are digitally integrated, leveraging AI, IoT, and cloud computing for portable devices and remote monitoring systems.",
+      "date": "2025-08-14",
+      "source": "Express Healthcare",
+      "category": "Innovation",
+      "link": "https://www.expresshealthcare.in/news/revolutionising-healthcare-the-rise-of-medical-device-start-ups-in-india/447621/",
+      "image": "image:39"
+    }
+  ]
+}
